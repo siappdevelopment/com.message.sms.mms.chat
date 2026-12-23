@@ -1000,7 +1000,7 @@ public class AppControlPreference {
 
     private static SharedPreferences manegePrefUtils() {
         return AppControllerManege.resoGetInstance().getSharedPreferences(
-                "mms__message", Context.MODE_PRIVATE);
+                "mms__chat", Context.MODE_PRIVATE);
     }
 
     public static boolean getreso__Ads_Free() {
