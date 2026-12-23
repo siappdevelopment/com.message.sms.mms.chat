@@ -75,7 +75,7 @@
             android:layout_marginHorizontal="@dimen/_5sdp"
             android:fontFamily="@font/gilroy_regular"
             android:singleLine="true"
-            android:text="Text &amp; SMS Chat"
+            android:text="SMS &amp; Text Chat"
             android:textAlignment="center"
             android:textColor="@color/black"
             android:textSize="@dimen/_12sdp" />

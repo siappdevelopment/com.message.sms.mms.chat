@@ -68,7 +68,7 @@
             android:layout_marginRight="@dimen/_16sdp"
             android:fontFamily="@font/gilroy_medium"
             android:gravity="bottom|center_horizontal"
-            android:text="Set Messages: Text &amp; SMS Chat as your Home app to activate launcher features."
+            android:text="Set Messages: SMS &amp; Text Chat as your Home app to activate launcher features."
             android:textColor="@color/grey_color"
             android:textSize="@dimen/_12sdp" />
 

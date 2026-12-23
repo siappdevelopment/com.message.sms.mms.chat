@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Messages Text & SMS Chat"
+rootProject.name = "Messages SMS & Text Chat"
 include ':app'
