@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.message.sms.mms.chat.adsmanege.NativeConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F2FA"
+    android:clickable="true"
+    android:fitsSystemWindows="true">
+
+    <FrameLayout
+        android:id="@+id/viewGroup"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="false" />
+
+    <!-- close button / countdown: top left, in line with the "Ad" tag of admob_big_native_ad -->
+    <FrameLayout
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_native_full_close"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ad_close"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Close"
+            android:padding="10dp"
+            android:src="@drawable/ic_native_full_close"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/ad_timer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fontFamily="@font/gilroy_medium"
+            android:gravity="center"
+            android:textColor="#1B1B1F"
+            android:textSize="14sp"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</com.message.sms.mms.chat.adsmanege.NativeConstraintLayout>

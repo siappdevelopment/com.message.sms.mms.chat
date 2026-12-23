@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/_20sdp"
+    android:background="@drawable/bg_unselected">
+
+    <TextView
+        android:id="@+id/btnAddWidget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="Wallpaper"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"/>
+</LinearLayout>

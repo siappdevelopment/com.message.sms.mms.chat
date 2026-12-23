@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="app_color">@color/primary</color>
+    <color name="bg_app">#FFFFFFFF</color>
+    <color name="browser_actions_bg_grey">#f5f5f5</color>
+    <color name="colorBackground">#ffffff</color>
+    <color name="dark_grey">#1B1B1B</color>
+    <color name="grey_color">#9F9F9F</color>
+    <color name="item_color">#f1f3f5</color>
+    <color name="language_selected">#E8F1FE</color>
+    <color name="subTextColor">#475569</color>
+    <string name="_01nyqmkp">01NYqMkp</string>
+    <string name="_0cmzrdtd">0cMzRDtd</string>
+    <string name="_1zyc2uaa">1ZyC2uAa</string>
+    <string name="_71wmnpq1">71WmNpQ1</string>
+    <string name="a9kq1zcs">A9Kq1zCs</string>
+    <string name="ak9vxnmd">aK9vXNmd</string>
+    <string name="awsdahdbh">Z5M6SE36</string>
+    <string name="browser_user_show">browser_user_show</string>
+    <string name="dbjnsjjs">dbjnsjjs</string>
+    <string name="e4jw9tviees2j2itemh19kc7m_sdp4xy">/E4jw9TVIEeS2j2ITemh19kc7M+Sdp4xY=</string>
+    <string name="fkdmdmfp">fkdmdmfp</string>
+    <string name="gaqhy7xacqe8_sbot_ci5mxnd5oic5nj8chnenwj4dvkspq6www8b">/gaQhY7xacQe8+SBot+Ci5MXNd5OiC5NJ8cHnENwj4dVKSpq6www8B</string>
+    <string name="h4pi0e4gcln0wb7er6s450_kjkszurenzbpqtekk5bne7odovuxdo">/H4Pi0e4GClN0Wb7er6s450+KJkSzuRenZbPqtEkK5Bne7ODOVUXdo</string>
+    <string name="is_user_advanced">Is_User_Advanced</string>
+    <string name="is_user_basic">Is_User_Basic</string>
+    <string name="is_user_exclude">Is_User_Exclude</string>
+    <string name="is_user_nonexclude">Is_User_NonExclude</string>
+    <string name="ivylo_wl1bqq_xbfwg_dzgyfbpxt70ia">+ivYlO+wL1bQq/XbfwG/DZGYfBPXt70IA=</string>
+    <string name="kdmjjkss">kdmjjkss</string>
+    <string name="pql7dmjd">pqL7dMJd</string>
+    <string name="sdsdsadsdsdsfsfsdfsdfsdfsdfsdfsdcsfsfs">VkX18xn/cSjqYsaRWFD1anrrfVa3kSpXZbhW0=</string>
+    <string name="ta5jlzud">tA5jLzUd</string>
+    <string name="vkx181ncjoxesr9nxkufhev7kqkpoyu_wgh2uov5gsb_eido3cs1ovmxphug2f6nix1xj4o3t5qxoxqg">VkX181NCjoxesr9nXkuFheV7kqkpOYu/WGh2uOV5GSB+eiDO3CS1OVMxPhuG2F6NiX1xj4o3T5qxoxQg==</string>
+    <string name="vkx186fuwewi5ydpits0xy7b10_1t4fa_d1ccxthk3nwymmjf9gi_wkq0i">VkX186FuwewI5YDpItS0Xy7B10/1T4fa+D1cCxThk3nWYMmJF9Gi/wKq0i</string>
+    <string name="vkx191b9i3kdqp0ngg9894cjsa7seyrffh5ze">VkX191B9i3kDQp0NGg9894Cjsa7SEyrffh5zE=</string>
+    <string name="vkx19mrrxrklerheen4_ofk0j8liol9_ih69_dnf5vwgyjwxclm6wddn1r">VkX19MRRxrKLeRHeEN4+ofk0J8liOL9+Ih69+dNf5vwgYjWXclm6WDDN1R</string>
+    <string name="vkx1_5muerfd5p7rd7xg_cm9c2eeitwatdjgcsuhfcvy7pxumcpqco2jtw">VkX1/5MueRFd5P7rD7XG/cm9c2EeITWATDJGcsuHfCvY7pxumcPQCo2JTW</string>
+    <string name="vkx1_7xahxpqrdi5jjziwk_75ga5oevxcwddrus_cjqm7_ya67xublcgg">VkX1+7XAHXpqRdi5jJZIWk/75gA5oeVxcWddRUS+cJQM7/YA67xUBLCgg/</string>
+    <string name="vkx1_8po1pjf6ojjlrqdrlkot36oblep1kbc5dctuzc2bkhr3gqqihto7o">VkX1/8Po1Pjf6oJJlRQDRLKot36obLEp1kBc5dctuzC2bKHr3gQqihtO7O</string>
+    <string name="vkx1_dfyzc0_bjzjicr_tfe7aecrltwv99jac_5whyu7cdo_z3vtpcbbbu">VkX1/DFyZC0/bJZJICr+TFe7aeCrLtWv99JAc+5WhYU7Cdo/Z3VtpcbBBU</string>
+    <string name="vkx1_szkmxpctbj97ulkqummy_ohep2angc3de_jfjss61ajgf_nvc6eyt">VkX1/SZKmxpCtBJ97ULKQuMMy/OheP2aNGC3dE+jFJSS61AJGF/NVc6Eyt</string>
+    <string name="vkx1_xmx_p7rbxlrf9caupt9xxyj4pt7b5qggo1pyeifgisvysjhrjpmcq">VkX1+XmX/P7rBxlrF9cAUpt9xXYJ4PT7B5QGgO1PyEifgisVYSJhRjPmCq</string>
+    <string name="vl1nowqs">vL1NoWqs</string>
+    <string name="xpnaljqs">xPNaLJqs</string>
+    <style name="Base.Theme.Launcher" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="colorPrimary">@color/app_color</item>
+        <item name="colorPrimaryVariant">@color/app_color</item>
+        <item name="colorSecondary">@color/app_color</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="Base.Theme.MainActivityTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorControlActivated">@color/primary</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement" tools:targetApi="35">true</item>
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="colorPrimary">@color/app_color</item>
+        <item name="colorPrimaryVariant">@color/app_color</item>
+        <item name="colorSecondary">@color/app_color</item>
+    </style>
+    <style name="NoTransitionAnimation" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+        <item name="android:taskToFrontEnterAnimation">@null</item>
+        <item name="android:taskToFrontExitAnimation">@null</item>
+        <item name="android:taskToBackEnterAnimation">@null</item>
+        <item name="android:taskToBackExitAnimation">@null</item>
+        <item name="android:wallpaperOpenEnterAnimation">@null</item>
+        <item name="android:wallpaperOpenExitAnimation">@null</item>
+        <item name="android:wallpaperCloseEnterAnimation">@null</item>
+        <item name="android:wallpaperCloseExitAnimation">@null</item>
+        <item name="android:wallpaperIntraOpenEnterAnimation">@null</item>
+        <item name="android:wallpaperIntraOpenExitAnimation">@null</item>
+        <item name="android:wallpaperIntraCloseEnterAnimation">@null</item>
+        <item name="android:wallpaperIntraCloseExitAnimation">@null</item>
+    </style>
+    <style name="Theme.Launcher" parent="Base.Theme.Launcher">
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.MainActivityTheme" parent="Base.Theme.MainActivityTheme">
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.MyApp.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fitsSystemWindows">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+    <style name="vardo_DialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/reso_anim_slide_in_right_view</item>
+        <item name="android:windowExitAnimation">@anim/reso_anim_slide_out_right_view</item>
+    </style>
+    <style name="vardo_RatingBar" parent="Theme.AppCompat">
+        <item name="colorControlNormal">#ADA1A1A1</item>
+        <item name="colorControlActivated">#AD707070</item>
+    </style>
+    <!-- install / uninstall screens -->
+    <color name="grey_bac">#838383</color>
+    <color name="gray_color">#9F9F9F</color>
+</resources>

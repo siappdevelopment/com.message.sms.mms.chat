@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-colour logo: notification small icon and Android 13+ themed icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M8.2,4.5H15.8A6.2,6.2 0,0 1,15.8 16.9H8.85V19C8.85,19.5 8.25,19.7 7.95,19.35L5.3,16.17A6.2,6.2 0,0 1,8.2 4.5ZM6.15,10.7a1.35,1.35 0,1 0,2.7 0a1.35,1.35 0,1 0,-2.7 0ZM10.65,10.7a1.35,1.35 0,1 0,2.7 0a1.35,1.35 0,1 0,-2.7 0ZM15.15,10.7a1.35,1.35 0,1 0,2.7 0a1.35,1.35 0,1 0,-2.7 0Z" />
+</vector>
